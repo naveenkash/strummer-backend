@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "declaration": true,
+    "emitDeclarationOnly": false,
+
+    "rootDir": "src/types",
+    "outDir": "types-dist",
+
+    "stripInternal": true
+  },
+  "include": ["src/types/**/*.ts"]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "@stummer/types",
+  "version": "0.1.5",
+  "private": false,
+  "type": "module",
+  "types": "types.d.ts",
+  "exports": {
+    ".": {
+      "import": "./index.js",
+      "require": "./index.js",
+      "types": "./types.d.ts"
+    }
+  },
+  "files": [
+    "*.d.ts"
+  ]
+}
